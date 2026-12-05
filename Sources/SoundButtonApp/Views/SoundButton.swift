@@ -11,7 +11,7 @@ struct SoundButton: View {
 
     var body: some View {
         Button {
-            Haptics.tap(.light)
+            Haptics.tap()
             AudioManager.shared.playSound(SoundGenerator.shared.buffer(for: sound))
         } label: {
             VStack(spacing: 12) {

@@ -38,13 +38,13 @@ extension Sound {
         Sound(
             id: UUID(), title: "Ding",
             systemSymbol: "bell.fill",
-            color: .accentRose,
+            color: .roseSand,
             type: .chord(frequencies: [659.25, 783.99, 987.77], duration: 0.6)
         ),
         Sound(
             id: UUID(), title: "Chime",
             systemSymbol: "wind",
-            color: .secondarySilver,
+            color: .silver,
             type: .chord(frequencies: [523.25, 659.25, 783.99], duration: 0.9)
         ),
         Sound(
@@ -62,7 +62,7 @@ extension Sound {
         Sound(
             id: UUID(), title: "Ping",
             systemSymbol: "dot.radiowaves.left.and.right",
-            color: .accentRose,
+            color: .roseSand,
             type: .tone(frequency: 1046.50, duration: 0.3)
         ),
         Sound(

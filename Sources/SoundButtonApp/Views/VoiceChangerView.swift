@@ -104,10 +104,10 @@ struct VoiceChangerView: View {
         Button {
             if audio.isRecording {
                 audio.stopRecording()
-                Haptics.tap(.medium)
+                Haptics.tap()
             } else {
                 audio.startRecording()
-                Haptics.tap(.light)
+                Haptics.tap()
             }
         } label: {
             HStack(spacing: 10) {
@@ -144,7 +144,7 @@ struct VoiceChangerView: View {
                             effect: effect,
                             isSelected: selectedEffect == effect
                         ) {
-                            Haptics.tap(.light)
+                            Haptics.tap()
                             selectedEffect = effect
                             audio.applyEffect(effect)
                         }
@@ -157,7 +157,7 @@ struct VoiceChangerView: View {
 
     private var playButtonSection: some View {
         Button {
-            Haptics.tap(.light)
+            Haptics.tap()
             audio.applyEffect(selectedEffect)
             audio.playRecording()
         } label: {

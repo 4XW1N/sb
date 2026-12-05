@@ -25,7 +25,7 @@ extension View {
 // MARK: - Haptics
 
 enum Haptics {
-    static func tap(_ style: UIImpactFeedbackGenerator.Style = .light) {
-        UIImpactFeedbackGenerator(style: style).impactOccurred()
+    static func tap() {
+        UIImpactFeedbackGenerator().impactOccurred()
     }
 }

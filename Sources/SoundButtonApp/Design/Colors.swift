@@ -13,16 +13,16 @@ extension Color {
     static let roseSand     = Color(red: 0.910, green: 0.765, blue: 0.729) // #E8C3BA — areia rosa (accent)
     static let productRed   = Color(red: 1.000, green: 0.231, blue: 0.188) // #FF3B30 — vermelho produto
 
-    // MARK: - Semantic colors (fully adaptive light / dark)
+    // MARK: - Semantic colors (fully adaptive light / dark — iOS 16 compatible)
 
-    static let appBackground    = Color(light: starlight, dark: deepPurple)
-    static let cardBackground   = Color(light: paperWhite, dark: spaceGray)
-    static let elevatedCard     = Color(light: silver.opacity(0.55), dark: spaceGray.opacity(0.80))
-    static let primaryText      = Color(light: spaceGray, dark: paperWhite)
-    static let secondaryText    = Color(light: midnight.opacity(0.70), dark: silver)
-    static let accentText       = Color(light: deepPurple, dark: roseSand)
-    static let borderColor      = Color(light: silver.opacity(0.45), dark: paperWhite.opacity(0.14))
-    static let destructiveText  = Color(light: productRed, dark: productRed)
+    static let appBackground    = Color(UIColor(dynamicProvider: { $0.userInterfaceStyle == .dark ? UIColor(red: 0.216, green: 0.094, blue: 0.271, alpha: 1) : UIColor(red: 0.941, green: 0.918, blue: 0.839, alpha: 1) }))
+    static let cardBackground   = Color(UIColor(dynamicProvider: { $0.userInterfaceStyle == .dark ? UIColor(red: 0.110, green: 0.110, blue: 0.118, alpha: 1) : UIColor(red: 1.000, green: 1.000, blue: 1.000, alpha: 1) }))
+    static let elevatedCard     = Color(UIColor(dynamicProvider: { $0.userInterfaceStyle == .dark ? UIColor(red: 0.110, green: 0.110, blue: 0.118, alpha: 0.80) : UIColor(red: 0.878, green: 0.878, blue: 0.878, alpha: 0.55) }))
+    static let primaryText      = Color(UIColor(dynamicProvider: { $0.userInterfaceStyle == .dark ? UIColor(red: 1.000, green: 1.000, blue: 1.000, alpha: 1) : UIColor(red: 0.110, green: 0.110, blue: 0.118, alpha: 1) }))
+    static let secondaryText    = Color(UIColor(dynamicProvider: { $0.userInterfaceStyle == .dark ? UIColor(red: 0.878, green: 0.878, blue: 0.878, alpha: 1) : UIColor(red: 0.000, green: 0.000, blue: 0.502, alpha: 0.70) }))
+    static let accentText       = Color(UIColor(dynamicProvider: { $0.userInterfaceStyle == .dark ? UIColor(red: 0.910, green: 0.765, blue: 0.729, alpha: 1) : UIColor(red: 0.216, green: 0.094, blue: 0.271, alpha: 1) }))
+    static let borderColor      = Color(UIColor(dynamicProvider: { $0.userInterfaceStyle == .dark ? UIColor(red: 1.000, green: 1.000, blue: 1.000, alpha: 0.14) : UIColor(red: 0.878, green: 0.878, blue: 0.878, alpha: 0.45) }))
+    static let destructiveText  = Color(productRed)
 }
 
 // MARK: - Shapes (rounded token scale: sm 12 / md 24 / lg 36)

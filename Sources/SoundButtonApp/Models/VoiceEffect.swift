@@ -25,11 +25,11 @@ enum VoiceEffect: String, CaseIterable, Identifiable {
 
     var color: Color {
         switch self {
-        case .normal:   return .secondarySilver
-        case .chipmunk: return .accentRose
+        case .normal:   return .silver
+        case .chipmunk: return .roseSand
         case .deep:     return .deepPurple
         case .robot:    return .midnight
-        case .echo:     return .accentRose
+        case .echo:     return .roseSand
         case .reverb:   return .deepPurple
         }
     }
