@@ -11,9 +11,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Select Xcode
-        run: sudo xcode-select -switch /Applications/Xcode_15.app/Contents/Developer
-
       - name: Build for iOS Simulator
         run: |
           xcodebuild \
