@@ -29,17 +29,17 @@ struct SoundButton: View {
             .frame(maxWidth: .infinity, minHeight: isPad ? 132 : 100)
             .background(Color.cardBackground)
             .overlay(
-                RoundedRectangle(cornerRadius: .radiusSm, style: .continuous)
+                RoundedRectangle(cornerRadius: .radiusSm)
                     .stroke(sound.color.opacity(isPressed ? 0.85 : 0.30), lineWidth: isPressed ? 2.5 : 1.5)
             )
-            .cornerRadius(.radiusSm, style: .continuous)
+            .cornerRadius(.radiusSm)
             .shadow(color: Color.black.opacity(0.18), radius: isPad ? 16 : 10, x: 0, y: 6)
             .scaleEffect(isPressed ? 0.94 : 1.0)
             .animation(.spring(response: 0.22, dampingFraction: 0.72), value: isPressed)
         }
         .buttonStyle(.plain)
         .onPress(
-            onPress: { isPressed = true },
+            perform: { isPressed = true },
             onRelease: { isPressed = false }
         )
     }

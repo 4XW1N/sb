@@ -115,10 +115,10 @@ struct VoiceChangerView: View {
                 Text(audio.isRecording ? "Stop Recording" : "Record Voice")
             }
             .font(.system(size: 20, weight: .semibold, design: .default))
-            .foregroundColor(Color(light: Color.deepPurple, dark: Color.paperWhite))
+            .foregroundColor(Color.deepPurple)
             .frame(maxWidth: .infinity, minHeight: 72)
             .background(audio.isRecording ? Color.productRed : Color.roseSand)
-            .cornerRadius(.radiusLg, style: .continuous)
+            .cornerRadius(.radiusLg)
             .shadow(
                 color: (audio.isRecording ? Color.productRed : Color.roseSand).opacity(0.45),
                 radius: isPad ? 20 : 14,
@@ -166,10 +166,10 @@ struct VoiceChangerView: View {
                 Text("Play Recording")
             }
             .font(.system(size: 18, weight: .semibold, design: .default))
-            .foregroundColor(Color(light: Color.deepPurple, dark: Color.paperWhite))
+            .foregroundColor(Color.deepPurple)
             .frame(maxWidth: .infinity, minHeight: 56)
             .background(Color.roseSand)
-            .cornerRadius(.radiusMd, style: .continuous)
+            .cornerRadius(.radiusMd)
             .shadow(color: Color.roseSand.opacity(0.5), radius: 12, x: 0, y: 6)
         }
         .buttonStyle(.plain)

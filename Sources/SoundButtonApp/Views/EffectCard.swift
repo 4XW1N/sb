@@ -14,7 +14,7 @@ struct EffectCard: View {
                     .symbolRenderingMode(.hierarchical)
                     .foregroundColor(
                         isSelected
-                        ? Color(light: Color.deepPurple, dark: Color.roseSand)
+                        ? Color.deepPurple
                         : Color.primaryText
                     )
 
@@ -27,10 +27,10 @@ struct EffectCard: View {
             .frame(width: 92, height: 112)
             .background(isSelected ? Color.roseSand : Color.cardBackground)
             .overlay(
-                RoundedRectangle(cornerRadius: .radiusSm, style: .continuous)
+                RoundedRectangle(cornerRadius: .radiusSm)
                     .stroke(Color.borderColor, lineWidth: 1.5)
             )
-            .cornerRadius(.radiusSm, style: .continuous)
+            .cornerRadius(.radiusSm)
             .shadow(color: Color.black.opacity(0.14), radius: 8, x: 0, y: 4)
             .scaleEffect(isSelected ? 0.96 : 1.0)
             .animation(.easeOut(duration: 0.16), value: isSelected)
