@@ -18,8 +18,7 @@ let package = Package(
         .executableTarget(
             name: "SoundButtonApp",
             dependencies: [],
-            path: "Sources/SoundButtonApp",
-            resources: [.process("Info.plist")]
+            path: "Sources/SoundButtonApp"
         )
     ]
 )
