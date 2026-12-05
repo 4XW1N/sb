@@ -22,7 +22,7 @@ extension Color {
     static let secondaryText    = Color(UIColor(dynamicProvider: { $0.userInterfaceStyle == .dark ? UIColor(red: 0.878, green: 0.878, blue: 0.878, alpha: 1) : UIColor(red: 0.000, green: 0.000, blue: 0.502, alpha: 0.70) }))
     static let accentText       = Color(UIColor(dynamicProvider: { $0.userInterfaceStyle == .dark ? UIColor(red: 0.910, green: 0.765, blue: 0.729, alpha: 1) : UIColor(red: 0.216, green: 0.094, blue: 0.271, alpha: 1) }))
     static let borderColor      = Color(UIColor(dynamicProvider: { $0.userInterfaceStyle == .dark ? UIColor(red: 1.000, green: 1.000, blue: 1.000, alpha: 0.14) : UIColor(red: 0.878, green: 0.878, blue: 0.878, alpha: 0.45) }))
-    static let destructiveText  = Color(productRed)
+    static let destructiveText  = Color(red: 1.000, green: 0.231, blue: 0.188)
 }
 
 // MARK: - Shapes (rounded token scale: sm 12 / md 24 / lg 36)
