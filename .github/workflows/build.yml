@@ -1,0 +1,34 @@
+name: Build iOS App
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: sudo xcode-select -switch /Applications/Xcode_15.app/Contents/Developer
+
+      - name: Build for iOS Simulator
+        run: |
+          xcodebuild \
+            -scheme SoundButtonApp \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            build
+
+      - name: Locate built .app
+        run: find build -name "*.app" -maxdepth 5
+
+      - name: Upload simulator build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: SoundButtonApp-simulator
+          path: |
+            build/**/*.app
+          retention-days: 7
