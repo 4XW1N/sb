@@ -20,46 +20,26 @@ jobs:
             -derivedDataPath build \
             build
 
-      - name: Archive for IPA
+      - name: Locate .app bundle
         run: |
-          xcodebuild \
-            -scheme SoundButtonApp \
-            -sdk iphoneos \
-            -destination 'generic/platform=iOS' \
-            -derivedDataPath build \
-            -archivePath build/SoundButtonApp.xcarchive \
-            archive 2>&1 || true
-
-      - name: Export IPA
-        run: |
-          if [ -d build/SoundButtonApp.xcarchive ]; then
-            cat > /tmp/ExportOptions.plist << 'EOF'
-            <?xml version="1.0" encoding="UTF-8"?>
-            <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-            <plist version="1.0">
-            <dict>
-                <key>method</key>
-                <string>development</string>
-                <key>compileBitcode</key>
-                <false>
-            </dict>
-            </plist>
-            EOF
-            xcodebuild -exportArchive \
-              -archivePath build/SoundButtonApp.xcarchive \
-              -exportOptionsPlist /tmp/ExportOptions.plist \
-              -exportPath build/ipa \
-              2>&1 || true
+          APP_PATH=$(find build -name "*.app" -type d | head -1)
+          echo "Found app at: $APP_PATH"
+          if [ -z "$APP_PATH" ]; then
+            echo "No .app bundle found"
+            exit 1
           fi
 
-      - name: List build outputs
-        run: find build -name "*.ipa" -o -name "*.app" -o -name "*.xcarchive" 2>/dev/null | head -20
+      - name: Copy .app to artifact dir
+        run: |
+          APP_PATH=$(find build -name "*.app" -type d | head -1)
+          mkdir -p dist
+          cp -R "$APP_PATH" dist/
+          ls -la dist/
 
-      - name: Upload build artifacts
+      - name: Upload device build artifact
         uses: actions/upload-artifact@v4
         with:
           name: SoundButtonApp-device
           path: |
-            build/**/*.ipa
-            build/**/*.app
+            dist/*.app
           retention-days: 7
