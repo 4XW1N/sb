@@ -1,4 +1,4 @@
-name: Build iOS App
+name: Build iOS App (Device)
 
 on:
   push:
@@ -11,25 +11,55 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Build for iOS Simulator
+      - name: Build for iOS Device (arm64)
         run: |
           xcodebuild \
             -scheme SoundButtonApp \
-            -sdk iphonesimulator \
-            -destination 'generic/platform=iOS Simulator' \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
             -derivedDataPath build \
             build
 
-      - name: Copy build products to dist
+      - name: Archive for IPA
         run: |
-          mkdir -p dist
-          cp -R build/Build/Products/Debug-iphonesimulator/* dist/
-          ls -la dist/
+          xcodebuild \
+            -scheme SoundButtonApp \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            -archivePath build/SoundButtonApp.xcarchive \
+            archive 2>&1 || true
 
-      - name: Upload simulator build artifact
+      - name: Export IPA
+        run: |
+          if [ -d build/SoundButtonApp.xcarchive ]; then
+            cat > /tmp/ExportOptions.plist << 'EOF'
+            <?xml version="1.0" encoding="UTF-8"?>
+            <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+            <plist version="1.0">
+            <dict>
+                <key>method</key>
+                <string>development</string>
+                <key>compileBitcode</key>
+                <false>
+            </dict>
+            </plist>
+            EOF
+            xcodebuild -exportArchive \
+              -archivePath build/SoundButtonApp.xcarchive \
+              -exportOptionsPlist /tmp/ExportOptions.plist \
+              -exportPath build/ipa \
+              2>&1 || true
+          fi
+
+      - name: List build outputs
+        run: find build -name "*.ipa" -o -name "*.app" -o -name "*.xcarchive" 2>/dev/null | head -20
+
+      - name: Upload build artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: SoundButtonApp-simulator
+          name: SoundButtonApp-device
           path: |
-            dist/*
+            build/**/*.ipa
+            build/**/*.app
           retention-days: 7
