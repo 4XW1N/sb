@@ -91,7 +91,6 @@ final class AudioManager: ObservableObject {
             pitchNode.rate = 1.0
             delayNode.wetDryMix = 0
             reverbNode.wetDryMix = 75
-            reverbNode.factoryPreset = .largeHall2
         }
     }
 
@@ -104,7 +103,7 @@ final class AudioManager: ObservableObject {
     func startRecording() {
         do {
             try AVAudioSession.sharedInstance()
-                .setCategory(.playAndRecord, mode: .default, options: [.defaultToSpeaker, .allowBluetooth])
+                .setCategory(.playAndRecord, mode: .default, options: [.defaultToSpeaker, .allowBluetoothHFP])
             try AVAudioSession.sharedInstance().setActive(true)
         } catch {
             print("Audio session setup failed: \(error)")
@@ -181,7 +180,7 @@ final class AudioManager: ObservableObject {
         player.stop()
         do {
             let file = try AVAudioFile(forReading: url)
-            player.scheduleFile(file, at: nil, options: .interrupts)
+            player.scheduleFile(file, at: nil)
             player.play()
         } catch {
             print("Playback failed: \(error)")
