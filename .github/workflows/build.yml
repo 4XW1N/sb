@@ -20,10 +20,18 @@ jobs:
             -derivedDataPath build \
             build
 
+      - name: Locate and copy .app
+        run: |
+          APP_PATH=$(find build -name "*.app" -type d | head -1)
+          echo "Found app at: $APP_PATH"
+          mkdir -p dist
+          cp -R "$APP_PATH" dist/
+          ls -la dist/
+
       - name: Upload simulator build artifact
         uses: actions/upload-artifact@v4
         with:
           name: SoundButtonApp-simulator
           path: |
-            build/**/*.app
+            dist/*.app
           retention-days: 7
