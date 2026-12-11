@@ -22,9 +22,14 @@ jobs:
 
       - name: Create unsigned .app bundle and .ipa
         run: |
-          # Find the compiled arm64 binary
-          BINARY=$(find build -name "SoundButtonApp" -type f -executable | head -1)
+          # Find the compiled arm64 binary (macOS BSD find doesn't support -executable)
+          BINARY=$(find build -name "SoundButtonApp" -type f | head -1)
           echo "Found binary: $BINARY"
+
+          if [ -z "$BINARY" ]; then
+            echo "No binary found!"
+            exit 1
+          fi
 
           # Create .app bundle structure
           APP_DIR="dist/SoundButtonApp.app"
