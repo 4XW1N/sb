@@ -1,4 +1,4 @@
-name: Build iOS App (Device)
+name: Build iOS App (Device IPA)
 
 on:
   push:
@@ -20,14 +20,43 @@ jobs:
             -derivedDataPath build \
             build
 
-      - name: List build products
-        run: find build -name "*.app" -o -name "*.ipa" 2>/dev/null | head -20
+      - name: Create unsigned .app bundle and .ipa
+        run: |
+          # Find the compiled arm64 binary
+          BINARY=$(find build -name "SoundButtonApp" -type f -executable | head -1)
+          echo "Found binary: $BINARY"
 
-      - name: Upload build products
+          # Create .app bundle structure
+          APP_DIR="dist/SoundButtonApp.app"
+          rm -rf "$APP_DIR"
+          mkdir -p "$APP_DIR/Contents/MacOS"
+          mkdir -p "$APP_DIR/Contents/Resources"
+
+          # Copy binary
+          cp "$BINARY" "$APP_DIR/Contents/MacOS/SoundButtonApp"
+          chmod +x "$APP_DIR/Contents/MacOS/SoundButtonApp"
+
+          # Copy Info.plist
+          cp Sources/SoundButtonApp/Info.plist "$APP_DIR/Contents/Info.plist"
+
+          # Fix Info.plist for iOS app bundle
+          plutil -replace CFBundleExecutable -string "SoundButtonApp" "$APP_DIR/Contents/Info.plist"
+          plutil -replace CFBundlePackageType -string "APPL" "$APP_DIR/Contents/Info.plist"
+
+          # Create .ipa (zip of Payload/SoundButtonApp.app)
+          mkdir -p dist/Payload
+          cp -R "$APP_DIR" "dist/Payload/SoundButtonApp.app"
+          cd dist
+          zip -r SoundButtonApp.ipa Payload/SoundButtonApp.app
+          cd ..
+
+          echo "IPA created at dist/SoundButtonApp.ipa"
+          ls -la dist/
+
+      - name: Upload IPA artifact
         uses: actions/upload-artifact@v4
         with:
-          name: SoundButtonApp-device
+          name: SoundButtonApp-ipa
           path: |
-            build/**/*.app
-            build/**/*.ipa
+            dist/SoundButtonApp.ipa
           retention-days: 7
