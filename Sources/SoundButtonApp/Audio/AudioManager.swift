@@ -101,33 +101,72 @@ final class AudioManager: ObservableObject {
     }
 
     func startRecording() {
+        let session = AVAudioSession.sharedInstance()
+
+        // Check / request microphone permission
+        switch session.recordPermission {
+        case .granted:
+            break
+        case .undetermined:
+            session.requestRecordPermission { [weak self] granted in
+                guard granted else { print("Microphone permission denied"); return }
+                DispatchQueue.main.async { self?.startRecording() }
+            }
+            return
+        case .denied:
+            print("Microphone permission denied")
+            return
+        @unknown default:
+            break
+        }
+
+        // Configure + activate audio session
         do {
-            try AVAudioSession.sharedInstance()
-                .setCategory(.playAndRecord, mode: .default, options: [.defaultToSpeaker, .allowBluetoothHFP])
-            try AVAudioSession.sharedInstance().setActive(true)
+            try session.setCategory(.playAndRecord, mode: .default, options: [.defaultToSpeaker, .allowBluetoothHFP])
+            try session.setActive(true)
         } catch {
             print("Audio session setup failed: \(error)")
+            return
         }
+
+        let inputNode = engine.inputNode
+
+        // Never hand an invalid format to installTap (crash: IsFormatSampleRateAndChannelCountValid)
+        let hwFormat = inputNode.outputFormat(forBus: 0)
+        print("Input format: sampleRate=\(hwFormat.sampleRate) channels=\(hwFormat.channelCount)")
+        let hwFormatValid = hwFormat.sampleRate > 0 && hwFormat.channelCount > 0
+        let tapFormat: AVAudioFormat? = hwFormatValid ? hwFormat : nil
+
+        // Remove any previously installed tap
+        inputNode.removeTap(onBus: 0)
 
         recordedSamples.removeAll()
         elapsedTime = 0
         recordingURL = nil
+        recordingFormat = hwFormatValid ? hwFormat : nil
 
-        let inputNode = engine.inputNode
-        recordingFormat = inputNode.outputFormat(forBus: 0)
+        inputNode.installTap(onBus: 0, bufferSize: 1024, format: tapFormat) { [weak self] buffer, _ in
+            guard let self = self else { return }
+            guard buffer.format.sampleRate > 0, buffer.format.channelCount > 0 else { return }
+            guard let floatChannelData = buffer.floatChannelData else { return }
 
-        inputNode.installTap(onBus: 0, bufferSize: 1024, format: recordingFormat) { [weak self] buffer, _ in
-            guard let self = self, let format = self.recordingFormat else { return }
-            let channel = buffer.floatChannelData![0]
-            for i in 0..<Int(buffer.frameLength) {
+            // Lock in the real format if we didn't have one yet
+            if self.recordingFormat == nil || (self.recordingFormat?.sampleRate ?? 0) == 0 {
+                self.recordingFormat = buffer.format
+            }
+            let sampleRate = self.recordingFormat?.sampleRate ?? buffer.format.sampleRate
+
+            let channel = floatChannelData[0]
+            let frameCount = Int(buffer.frameLength)
+            for i in 0..<frameCount {
                 self.recordedSamples.append(channel[i])
             }
             DispatchQueue.main.async {
-                self.elapsedTime = Double(self.recordedSamples.count) / format.sampleRate
+                self.elapsedTime = Double(self.recordedSamples.count) / max(sampleRate, 1)
             }
         }
 
-        try? engine.start()
+        if !engine.isRunning { try? engine.start() }
         isRecording = true
 
         recordTimer = Timer.scheduledTimer(withTimeInterval: 0.1, repeats: true) { [weak self] _ in
@@ -147,6 +186,10 @@ final class AudioManager: ObservableObject {
         elapsedTime = 0
 
         guard !recordedSamples.isEmpty, let format = recordingFormat else {
+            return nil
+        }
+        guard format.sampleRate > 0, format.channelCount > 0 else {
+            print("Invalid recording format: sampleRate=\(format.sampleRate) channels=\(format.channelCount)")
             return nil
         }
 
