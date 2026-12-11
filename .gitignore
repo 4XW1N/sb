@@ -1,0 +1,9 @@
+.build/
+DerivedData/
+*.xcworkspace/
+*.xcuserdata/
+*.xcblueprint/
+.xcodeproj/
+.xcschememanagement.plist
+.DS_Store
+dist/
