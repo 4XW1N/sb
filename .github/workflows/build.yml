@@ -31,22 +31,23 @@ jobs:
             exit 1
           fi
 
-          # Create .app bundle structure
+          # Create iOS .app bundle structure (files in bundle root, no Contents/ dir)
           APP_DIR="dist/SoundButtonApp.app"
           rm -rf "$APP_DIR"
-          mkdir -p "$APP_DIR/Contents/MacOS"
-          mkdir -p "$APP_DIR/Contents/Resources"
+          mkdir -p "$APP_DIR"
 
-          # Copy binary
-          cp "$BINARY" "$APP_DIR/Contents/MacOS/SoundButtonApp"
-          chmod +x "$APP_DIR/Contents/MacOS/SoundButtonApp"
+          # Copy executable into bundle root
+          cp "$BINARY" "$APP_DIR/SoundButtonApp"
+          chmod +x "$APP_DIR/SoundButtonApp"
 
-          # Copy Info.plist
-          cp Sources/SoundButtonApp/Info.plist "$APP_DIR/Contents/Info.plist"
+          # Copy Info.plist into bundle root
+          cp Sources/SoundButtonApp/Info.plist "$APP_DIR/Info.plist"
 
           # Fix Info.plist for iOS app bundle
-          plutil -replace CFBundleExecutable -string "SoundButtonApp" "$APP_DIR/Contents/Info.plist"
-          plutil -replace CFBundlePackageType -string "APPL" "$APP_DIR/Contents/Info.plist"
+          plutil -replace CFBundleExecutable -string "SoundButtonApp" "$APP_DIR/Info.plist"
+          plutil -replace CFBundlePackageType -string "APPL" "$APP_DIR/Info.plist"
+          plutil -replace CFBundleName -string "SoundButtonApp" "$APP_DIR/Info.plist"
+          plutil -replace CFBundleDisplayName -string "SoundButton" "$APP_DIR/Info.plist"
 
           # Create .ipa (zip of Payload/SoundButtonApp.app)
           mkdir -p dist/Payload
