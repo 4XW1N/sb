@@ -1,0 +1,12 @@
+/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Audio/AudioManager.swift
+/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Audio/SoundGenerator.swift
+/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Design/Colors.swift
+/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Design/Interaction.swift
+/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Models/Sound.swift
+/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Models/VoiceEffect.swift
+/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/SoundButtonApp.swift
+/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/ContentView.swift
+/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/EffectCard.swift
+/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/SoundButton.swift
+/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/SoundboardView.swift
+/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/VoiceChangerView.swift

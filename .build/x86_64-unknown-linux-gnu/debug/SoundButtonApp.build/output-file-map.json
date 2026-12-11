@@ -1,0 +1,89 @@
+{
+  "": {
+    "swift-dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/primary.swiftdeps"
+  },
+  "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Audio/AudioManager.swift": {
+    "dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/AudioManager.d",
+    "object": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/AudioManager.swift.o",
+    "swiftmodule": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/AudioManager~partial.swiftmodule",
+    "swift-dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/AudioManager.swiftdeps",
+    "diagnostics": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/AudioManager.dia"
+  },
+  "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Audio/SoundGenerator.swift": {
+    "dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundGenerator.d",
+    "object": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundGenerator.swift.o",
+    "swiftmodule": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundGenerator~partial.swiftmodule",
+    "swift-dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundGenerator.swiftdeps",
+    "diagnostics": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundGenerator.dia"
+  },
+  "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Design/Colors.swift": {
+    "dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Colors.d",
+    "object": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Colors.swift.o",
+    "swiftmodule": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Colors~partial.swiftmodule",
+    "swift-dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Colors.swiftdeps",
+    "diagnostics": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Colors.dia"
+  },
+  "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Design/Interaction.swift": {
+    "dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Interaction.d",
+    "object": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Interaction.swift.o",
+    "swiftmodule": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Interaction~partial.swiftmodule",
+    "swift-dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Interaction.swiftdeps",
+    "diagnostics": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Interaction.dia"
+  },
+  "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Models/Sound.swift": {
+    "dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Sound.d",
+    "object": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Sound.swift.o",
+    "swiftmodule": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Sound~partial.swiftmodule",
+    "swift-dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Sound.swiftdeps",
+    "diagnostics": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Sound.dia"
+  },
+  "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Models/VoiceEffect.swift": {
+    "dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/VoiceEffect.d",
+    "object": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/VoiceEffect.swift.o",
+    "swiftmodule": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/VoiceEffect~partial.swiftmodule",
+    "swift-dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/VoiceEffect.swiftdeps",
+    "diagnostics": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/VoiceEffect.dia"
+  },
+  "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/SoundButtonApp.swift": {
+    "dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundButtonApp.d",
+    "object": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundButtonApp.swift.o",
+    "swiftmodule": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundButtonApp~partial.swiftmodule",
+    "swift-dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundButtonApp.swiftdeps",
+    "diagnostics": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundButtonApp.dia"
+  },
+  "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/ContentView.swift": {
+    "dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/ContentView.d",
+    "object": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/ContentView.swift.o",
+    "swiftmodule": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/ContentView.swiftdeps",
+    "diagnostics": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/ContentView.dia"
+  },
+  "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/EffectCard.swift": {
+    "dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/EffectCard.d",
+    "object": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/EffectCard.swift.o",
+    "swiftmodule": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/EffectCard~partial.swiftmodule",
+    "swift-dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/EffectCard.swiftdeps",
+    "diagnostics": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/EffectCard.dia"
+  },
+  "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/SoundButton.swift": {
+    "dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundButton.d",
+    "object": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundButton.swift.o",
+    "swiftmodule": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundButton~partial.swiftmodule",
+    "swift-dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundButton.swiftdeps",
+    "diagnostics": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundButton.dia"
+  },
+  "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/SoundboardView.swift": {
+    "dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundboardView.d",
+    "object": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundboardView.swift.o",
+    "swiftmodule": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundboardView~partial.swiftmodule",
+    "swift-dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundboardView.swiftdeps",
+    "diagnostics": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundboardView.dia"
+  },
+  "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/VoiceChangerView.swift": {
+    "dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/VoiceChangerView.d",
+    "object": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/VoiceChangerView.swift.o",
+    "swiftmodule": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/VoiceChangerView~partial.swiftmodule",
+    "swift-dependencies": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/VoiceChangerView.swiftdeps",
+    "diagnostics": "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/VoiceChangerView.dia"
+  }
+}

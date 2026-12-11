@@ -1,0 +1,418 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.SoundButtonApp-x86_64-unknown-linux-gnu-debug.module" : {
+      "executable" : "/usr/libexec/swift/6.3.2/bin/swiftc",
+      "fileList" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/sources",
+      "importPath" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Audio/AudioManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Audio/SoundGenerator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Design/Colors.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Design/Interaction.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Models/Sound.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Models/VoiceEffect.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/SoundButtonApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/EffectCard.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/SoundButton.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/SoundboardView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/VoiceChangerView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/swift-version-1FF4E88C46A20560.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "SoundButtonApp",
+      "moduleOutputPath" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/Modules/SoundButtonApp.swiftmodule",
+      "objects" : [
+        "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/AudioManager.swift.o",
+        "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundGenerator.swift.o",
+        "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Colors.swift.o",
+        "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Interaction.swift.o",
+        "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Sound.swift.o",
+        "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/VoiceEffect.swift.o",
+        "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundButtonApp.swift.o",
+        "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/ContentView.swift.o",
+        "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/EffectCard.swift.o",
+        "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundButton.swift.o",
+        "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundboardView.swift.o",
+        "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/VoiceChangerView.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "SoundButtonApp_main",
+        "-swift-version",
+        "5",
+        "-g",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "soundbuttonapp",
+        "-Xcc",
+        "-fno-omit-frame-pointer"
+      ],
+      "outputFileMapPath" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/AudioManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundGenerator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Colors.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Interaction.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Sound.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/VoiceEffect.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundButtonApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/EffectCard.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundButton.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundboardView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/VoiceChangerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/Modules/SoundButtonApp.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Audio/AudioManager.swift",
+        "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Audio/SoundGenerator.swift",
+        "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Design/Colors.swift",
+        "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Design/Interaction.swift",
+        "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Models/Sound.swift",
+        "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Models/VoiceEffect.swift",
+        "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/SoundButtonApp.swift",
+        "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/ContentView.swift",
+        "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/EffectCard.swift",
+        "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/SoundButton.swift",
+        "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/SoundboardView.swift",
+        "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/VoiceChangerView.swift"
+      ],
+      "tempsPath" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "SoundButtonApp" : [
+      "/usr/libexec/swift/6.3.2/bin/swiftc",
+      "-module-name",
+      "SoundButtonApp",
+      "-package-name",
+      "soundbuttonapp",
+      "-c",
+      "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Audio/AudioManager.swift",
+      "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Audio/SoundGenerator.swift",
+      "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Design/Colors.swift",
+      "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Design/Interaction.swift",
+      "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Models/Sound.swift",
+      "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Models/VoiceEffect.swift",
+      "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/SoundButtonApp.swift",
+      "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/ContentView.swift",
+      "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/EffectCard.swift",
+      "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/SoundButton.swift",
+      "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/SoundboardView.swift",
+      "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/VoiceChangerView.swift",
+      "-I",
+      "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "-target",
+      "x86_64-unknown-linux-gnu",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "SoundButtonApp_main",
+      "-swift-version",
+      "5",
+      "-g",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "soundbuttonapp",
+      "-Xcc",
+      "-fno-omit-frame-pointer",
+      "-driver-use-frontend-path",
+      "/usr/libexec/swift/6.3.2/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "SoundButtonApp" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Audio/AudioManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Audio/SoundGenerator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Design/Colors.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Design/Interaction.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Models/Sound.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Models/VoiceEffect.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/SoundButtonApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/EffectCard.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/SoundButton.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/SoundboardView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/Sources/SoundButtonApp/Views/VoiceChangerView.swift"
+        }
+      ],
+      "outputFilePath" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/sources"
+    },
+    "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/AudioManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Colors.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/EffectCard.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Interaction.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/Sound.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundButton.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundButtonApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundButtonApp.swiftmodule.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundGenerator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/SoundboardView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/VoiceChangerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.build/VoiceEffect.swift.o"
+        }
+      ],
+      "outputFilePath" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/SoundButtonApp.product/Objects.LinkFileList"
+    },
+    "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/swift-version-1FF4E88C46A20560.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/usr/libexec/swift/6.3.2/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/var/home/aswinkumarank/SoundButtonApp/.build/x86_64-unknown-linux-gnu/debug/swift-version-1FF4E88C46A20560.txt"
+    }
+  }
+}
